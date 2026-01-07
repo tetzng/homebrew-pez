@@ -1,25 +1,25 @@
 class Pez < Formula
   desc "A Rust-based plugin manager for fish."
   homepage "https://github.com/tetzng/pez"
-  version "0.4.1"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tetzng/pez/releases/download/v0.4.1/pez-aarch64-apple-darwin.tar.xz"
-      sha256 "0cfa4396c927591425e89eedc3c3c056e1eb77d7507a6878f1ab22ceb1561ece"
+      url "https://github.com/tetzng/pez/releases/download/v0.4.2/pez-aarch64-apple-darwin.tar.xz"
+      sha256 "1a40e7ad068fb98c91842c21d3096e932121dae6732be9f90d05b4d412b5c97a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tetzng/pez/releases/download/v0.4.1/pez-x86_64-apple-darwin.tar.xz"
-      sha256 "dedf5181557616d91d1d08f6bcf2052fb0b948b4177d38b890f1e0c54b95886a"
+      url "https://github.com/tetzng/pez/releases/download/v0.4.2/pez-x86_64-apple-darwin.tar.xz"
+      sha256 "d4c3db5eab9829398876b1b125e71b64e1a7bc3ad6c1d5c9a392048539e2f7fd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tetzng/pez/releases/download/v0.4.1/pez-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "991b727514a54e60c3ba9f6f6f6dcfa225f33ad92437c655e49aae73c772f27f"
+      url "https://github.com/tetzng/pez/releases/download/v0.4.2/pez-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c1a4f2aeacab3281564d135f973f93791e2b153d099aa09d00c4d58237e4174e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tetzng/pez/releases/download/v0.4.1/pez-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "af166cab45e166806968c6ece702b810d763871391ba36c820f59d3b85239dcc"
+      url "https://github.com/tetzng/pez/releases/download/v0.4.2/pez-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "af5c49d0b85c59305fe28e50c3336052df3c3c9e646c54eec196d5fcaa5d1cd5"
     end
   end
   license "MIT"
